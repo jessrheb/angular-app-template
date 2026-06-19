@@ -23,13 +23,18 @@
   "private": true,
   "packageManager": "npm@11.17.0",
   "dependencies": {
+    "@angular/cdk": "^21.0.0",
     "@angular/common": "^21.0.0",
     "@angular/compiler": "^21.0.0",
     "@angular/core": "^21.0.0",
     "@angular/forms": "^21.0.0",
+    "@angular/material": "^21.0.0",
     "@angular/platform-browser": "^21.0.0",
     "@angular/router": "^21.0.0",
+    "@auth0/angular-jwt": "^5.2.0",
+    "jwt-decode": "^4.0.0",
     "rxjs": "~7.8.0",
+    "the-new-css-reset": "^1.11.3",
     "tslib": "^2.3.0"
   },
   "devDependencies": {
